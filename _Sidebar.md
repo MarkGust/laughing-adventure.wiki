@@ -1,0 +1,1 @@
+Jokes, mistakes people make, animals acting on instinct, irony, sarcasm
